@@ -816,6 +816,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Mockoon](https://mockoon.com/) - Mock API in seconds. ![Open Source][oss]
 - [Mu](https://codewith.mu/) - Simple Python editor for beginner programmers. ![Free][free]
 - [OpenInCode](https://github.com/sozercan/OpenInCode) - Finder toolbar app to open current folder in Visual Studio Code. ![Open Source][oss]
+- [Notch So Good](https://github.com/deepshal99/notch-so-good) - A pixel-art crab lives in your MacBook notch and monitors Claude Code sessions with animations and notifications. ![Open Source][oss]
 - [PaintCode 3](https://www.paintcodeapp.com/) - Turn drawings into Swift code. ![Dollar][mon]
 - [Pashua](https://github.com/BlueM/Pashua) - Native macOS dialogs for scripting languages. ![Open Source][oss]
 - [Patterns](https://krillapps.com/patterns/) - macOS tool for building and testing regular expressions. ![Dollar][mon]
